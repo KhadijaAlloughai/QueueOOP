@@ -1,5 +1,3 @@
-package org.example.fromkhadija.bounstask;
-
 public class BubbleSort implements SortStrategy {
     public void sort(int[] Numbers) {
         System.out.println("\n\n*******************BubbleSort*******************");
