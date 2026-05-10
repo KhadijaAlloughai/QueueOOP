@@ -1,5 +1,3 @@
-package org.example.fromkhadija.bounstask;
-
 public class SelectionSort implements SortStrategy {
 
     @Override
