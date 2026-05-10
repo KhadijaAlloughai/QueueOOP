@@ -1,5 +1,3 @@
-package org.example.fromkhadija.bounstask;
-
 public class InputParser {
     public static int [] parse(String input) {
 
