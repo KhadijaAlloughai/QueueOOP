@@ -1,5 +1,3 @@
-package org.example.fromkhadija.bounstask;
-
 import java.util.Scanner;
 
 public class InternQueueSorter {
